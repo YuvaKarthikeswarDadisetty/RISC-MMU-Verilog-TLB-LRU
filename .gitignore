@@ -1,0 +1,21 @@
+# Vivado files
+*.jou
+*.log
+*.str
+*.wdb
+*.vcd
+*.pb
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.Xil/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+*.bak
